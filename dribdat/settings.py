@@ -23,6 +23,8 @@ class Config(object):
     DRIBDAT_STYLE = os_env.get("DRIBDAT_STYLE", "")
     DRIBDAT_THEME = os_env.get("DRIBDAT_THEME", "brite")
     DRIBDAT_STAGE = os_env.get("DRIBDAT_STAGE", "")
+    # Interface language, e.g. "ko"; if empty, follow the browser
+    DRIBDAT_LOCALE = os_env.get("DRIBDAT_LOCALE", "")
     BACKBOARD_URL = os_env.get("BACKBOARD_URL", None)
 
     # Application options
@@ -84,6 +86,7 @@ class Config(object):
         "CSP_DIRECTIVES", "default-src * 'unsafe-inline' 'unsafe-eval' data:"
     )
     TIME_ZONE = os_env.get("TIME_ZONE", "UTC")
+    BABEL_DEFAULT_LOCALE = "en"
     MAX_CONTENT_LENGTH = int(os_env.get("MAX_CONTENT_LENGTH", 1 * 1024 * 1024))
 
     # Configure an external LLM API

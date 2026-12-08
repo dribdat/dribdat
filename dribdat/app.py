@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 """The app module, containing the app factory function."""
 
-from flask import Flask, render_template
+from flask import Flask, render_template, request
+from flask_babel import get_locale
 from flask_cors import CORS
 from flask_mailman import Mail
 from flask_talisman import Talisman
@@ -13,6 +14,7 @@ from dribdat import commands, public, admin
 from dribdat.assets import assets  # noqa: I005
 from dribdat.sso import get_auth_blueprint
 from dribdat.extensions import (
+    babel,
     hashing,
     cache,
     db,
@@ -72,7 +74,29 @@ def register_extensions(app):
     migrate.init_app(app, db)
     init_mailman(app)
     init_talisman(app)
+    init_babel(app)
     return None
+
+
+def init_babel(app):
+    """Initialize translations of the user interface."""
+
+    def select_locale():
+        """Use the configured language, else the browser's, else English."""
+        if app.config["DRIBDAT_LOCALE"]:
+            return app.config["DRIBDAT_LOCALE"]
+        available = [str(loc) for loc in babel.list_translations()]
+        return request.accept_languages.best_match(available)
+
+    babel.init_app(app, locale_selector=select_locale)
+    app.jinja_env.globals["get_locale"] = get_locale
+
+    if not app.config["DRIBDAT_LOCALE"]:
+
+        @app.after_request
+        def vary_on_language(response):
+            response.vary.add("Accept-Language")
+            return response
 
 
 def init_mailman(app):

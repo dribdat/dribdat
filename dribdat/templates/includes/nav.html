@@ -2,10 +2,10 @@
 
   <!-- Brand and toggle get grouped for better mobile display -->
   <div class="navbar-header">
-    <button type="button" class="navbar-toggler ms-2" data-bs-toggle="collapse" data-bs-target="#navbar-main-collapse" aria-controls="navbar-main-collapse" aria-expanded="false" aria-label="Toggle navigation">
+    <button type="button" class="navbar-toggler ms-2" data-bs-toggle="collapse" data-bs-target="#navbar-main-collapse" aria-controls="navbar-main-collapse" aria-expanded="false" aria-label="{{ _('Toggle navigation') }}">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <a class="navbar-brand" href="{{ url_for('public.home') }}" title="GO HOME">
+    <a class="navbar-brand" href="{{ url_for('public.home') }}" title="{{ _('GO HOME') }}">
       <i style="-moz-transform: scale(1, 1); -webkit-transform: scale(1, 1); -o-transform: scale(1, 1); -ms-transform: scale(1, 1); transform: scale(1, 1);" class="fa fa-thumbs-up" aria-hidden="true"></i>
       <i style="-moz-transform: scale(1, 1); -webkit-transform: scale(1, 1); -o-transform: scale(1, 1); -ms-transform: scale(1, 1); transform: scale(1, 1);" class="fa fa-lightbulb-o" aria-hidden="true"></i>
       <i style="-moz-transform: scale(-1, 1); -webkit-transform: scale(-1, 1); -o-transform: scale(-1, 1); -ms-transform: scale(-1, 1); transform: scale(-1, 1);" class="fa fa-thumbs-up" aria-hidden="true"></i>
@@ -19,20 +19,20 @@
 
       <li class="nav-item">
         <a class="nav-link {% if active == 'dribs' %}active{% endif %}"
-           title="Latest posts from the teams"
+           title="{{ _('Latest posts from the teams') }}"
            href="{{ url_for('public.dribs') }}">
           <i class="fa fa-comment bg-warning text-white" aria-hidden="true"></i>
-          Dribs
+          {{ _('Dribs') }}
         </a>
       </li>
 
     {% if current_user and current_user.is_admin %}
       <li class="nav-item admin-area">
         <a class="nav-link{{ ' active' if active == 'index' }}"
-            title="The engine room"
+            title="{{ _('The engine room') }}"
             href="{{ url_for('admin.index') }}">
           <i class="fa fa-gear bg-danger text-white" aria-hidden="true"></i>
-          Admin
+          {{ _('Admin') }}
         </a>
       </li>
     {% endif %}
@@ -52,38 +52,38 @@
             <a id="project-post"
                class="nav-link{{ ' active' if active == 'post' }}"
                href="{{ url_for('public.user_post') }}"
-               title="Post an update to your current project">
+               title="{{ _('Post an update to your current project') }}">
               <i class="fa fa-clock-o bg-info text-white" aria-hidden="true"></i>
-              Post
+              {{ _('Post') }}
             </a>
           </li>
       {% else %}
         <li class="nav-item">
           <a class="nav-link nav-login"
-             title="Sign in with your account"
+             title="{{ _('Sign in with your account') }}"
              href="{{ url_for('auth.enter') }}">
             <i class="fa fa-sign-in" aria-hidden="true"></i>
-            Log&nbsp;in
+            {{ _('Log&nbsp;in') }}
           </a>
         </li>
       {% endif %}
 
       <li class="nav-item">
         <a class="nav-link{{ ' active' if active == 'people' or active == 'profile' }}"
-           title="List and search for participants"
+           title="{{ _('List and search for participants') }}"
         {% if current_event %}
            href="{{ url_for('public.event_participants', event_id=current_event.id) }}">
         {% else %}
            href="{{ url_for('public.all_participants') }}">
         {% endif %}
           <i class="fa fa-user bg-primary text-white" aria-hidden="true"></i>
-          People
+          {{ _('People') }}
         </a>
       </li>
 
     {% endif %}
       <li class="nav-item me-0 pe-0">
-        <a class="nav-link pe-0" title="Search this dribdat site"
+        <a class="nav-link pe-0" title="{{ _('Search this dribdat site') }}"
            onclick="$('#search input').focus()">
           <i class="fa fa-search bg-dark text-white" aria-hidden="true"></i>
         </a>
@@ -93,7 +93,7 @@
     <span data-action="{{ url_for('api.project_search_json') }}"
           id="search" class="form-inline ms-0 my-2 my-lg-0 me-auto">
       <input class="form-control ms-0" type="search" name="q"
-             aria-label="Search projects" placeholder="Find">
+             aria-label="{{ _('Search projects') }}" placeholder="{{ _('Find') }}">
     </span>
 
   </div><!-- /.navbar-collapse -->
@@ -106,8 +106,8 @@
     <table class="table mt-4 hidden">
       <thead class="thead">
         <tr>
-          <th scope="col">Team</th>
-          <th scope="col" width="33%">Event</th>
+          <th scope="col">{{ _('Team') }}</th>
+          <th scope="col" width="33%">{{ _('Event') }}</th>
         </tr>
       </thead>
       <tbody id="search-results"></tbody>
@@ -119,7 +119,7 @@
 <!-- Popup global alerts -->
 <div id="global-notifications-alert" class="hidden">
   <div class="alert alert-info text-dark">
-    <button type="button" class="btn-close float-right mb-1" data-bs-dismiss="alert" aria-label="Close"></button>
+    <button type="button" class="btn-close float-right mb-1" data-bs-dismiss="alert" aria-label="{{ _('Close') }}"></button>
     <span id="notifications-status-text"></span>
   </div>
 </div>
