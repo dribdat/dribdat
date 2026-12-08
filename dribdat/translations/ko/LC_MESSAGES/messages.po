@@ -1,0 +1,146 @@
+# Korean translations for dribdat.
+# Copyright (C) 2026 Dribdat Collective
+# This file is distributed under the same license as the dribdat project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: dribdat 0.9.5\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-08 20:48+0900\n"
+"PO-Revision-Date: 2026-12-08 20:46+0900\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ko\n"
+"Language-Team: ko <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: dribdat/templates/layout.html:57
+msgid "RSS: Latest dribs"
+msgstr "RSS: 최근 소식"
+
+#: dribdat/templates/includes/nav.html:122 dribdat/templates/layout.html:84
+msgid "Close"
+msgstr "닫기"
+
+#: dribdat/templates/includes/footer.html:3
+msgid "View the terms and conditions"
+msgstr "이용 약관 보기"
+
+#: dribdat/templates/includes/footer.html:5
+msgid "Terms"
+msgstr "약관"
+
+#: dribdat/templates/includes/footer.html:8
+msgid "About this platform"
+msgstr "이 플랫폼 소개"
+
+#: dribdat/templates/includes/footer.html:10
+msgid "Help"
+msgstr "도움말"
+
+#: dribdat/templates/includes/footer.html:14
+msgid "See our web analytics"
+msgstr "웹 통계 보기"
+
+#: dribdat/templates/includes/footer.html:16
+msgid "Analytics"
+msgstr "통계"
+
+#: dribdat/templates/includes/footer.html:23
+#: dribdat/templates/includes/nav.html:35
+msgid "Admin"
+msgstr "관리"
+
+#: dribdat/templates/includes/footer.html:33
+msgid "Toggle showing alert notifications"
+msgstr "알림 표시 켜기/끄기"
+
+#: dribdat/templates/includes/footer.html:35
+msgid "Alerts"
+msgstr "알림"
+
+#: dribdat/templates/includes/footer.html:39
+msgid "Go to my user profile"
+msgstr "내 프로필로 가기"
+
+#: dribdat/templates/includes/footer.html:41
+msgid "Profile"
+msgstr "프로필"
+
+#: dribdat/templates/includes/footer.html:45
+msgid "Log out"
+msgstr "로그아웃"
+
+#: dribdat/templates/includes/footer.html:51
+msgid "Log in"
+msgstr "로그인"
+
+#: dribdat/templates/includes/footer.html:53
+#: dribdat/templates/includes/nav.html:66
+msgid "Log&nbsp;in"
+msgstr "로그인"
+
+#: dribdat/templates/includes/nav.html:5
+msgid "Toggle navigation"
+msgstr "메뉴 열기/닫기"
+
+#: dribdat/templates/includes/nav.html:8
+msgid "GO HOME"
+msgstr "처음으로"
+
+#: dribdat/templates/includes/nav.html:22
+msgid "Latest posts from the teams"
+msgstr "팀들의 최근 소식"
+
+#: dribdat/templates/includes/nav.html:25
+msgid "Dribs"
+msgstr "소식"
+
+#: dribdat/templates/includes/nav.html:32
+msgid "The engine room"
+msgstr "관리 화면"
+
+#: dribdat/templates/includes/nav.html:55
+msgid "Post an update to your current project"
+msgstr "지금 프로젝트에 새 소식 올리기"
+
+#: dribdat/templates/includes/nav.html:57
+msgid "Post"
+msgstr "올리기"
+
+#: dribdat/templates/includes/nav.html:63
+msgid "Sign in with your account"
+msgstr "계정으로 로그인"
+
+#: dribdat/templates/includes/nav.html:73
+msgid "List and search for participants"
+msgstr "참가자 목록과 검색"
+
+#: dribdat/templates/includes/nav.html:80
+msgid "People"
+msgstr "참가자"
+
+#: dribdat/templates/includes/nav.html:86
+msgid "Search this dribdat site"
+msgstr "이 사이트에서 검색"
+
+#: dribdat/templates/includes/nav.html:96
+msgid "Search projects"
+msgstr "프로젝트 검색"
+
+#: dribdat/templates/includes/nav.html:96
+msgid "Find"
+msgstr "찾기"
+
+#: dribdat/templates/includes/nav.html:109
+msgid "Team"
+msgstr "팀"
+
+#: dribdat/templates/includes/nav.html:110
+msgid "Event"
+msgstr "행사"
+

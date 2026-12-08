@@ -1,26 +1,26 @@
 <footer id="footer">
 
-  <a href="{{ url_for('public.terms') }}" title="View the terms and conditions">
+  <a href="{{ url_for('public.terms') }}" title="{{ _('View the terms and conditions') }}">
     <i class="fa fa-exclamation ms-3" aria-hidden="true"></i>
-    Terms
+    {{ _('Terms') }}
   </a>
 
-  <a href="{{ url_for('public.about') }}" title="About this platform">
+  <a href="{{ url_for('public.about') }}" title="{{ _('About this platform') }}">
     ⬡⬢
-    Help 
+    {{ _('Help') }} 
   </a>
 
   {% if config.ANALYTICS_HREF %}
-    <a href="{{ config.ANALYTICS_HREF }}" title="See our web analytics">
+    <a href="{{ config.ANALYTICS_HREF }}" title="{{ _('See our web analytics') }}">
       <i class="fa fa-bar-chart" aria-hidden="true"></i>
-      Analytics
+      {{ _('Analytics') }}
     </a>
   {% endif %}
 
   {% if current_user and current_user.is_admin %}
     <a href="{{ url_for('admin.index') }}" class="font-bold">
       <i class="fa fa-gear" aria-hidden="true"></i>
-      Admin
+      {{ _('Admin') }}
     </a>
   {% endif %}
 
@@ -30,27 +30,27 @@
     </li>
     {% if current_user and current_user.is_authenticated %}
       <li>
-        <a href="#top" id="notification-button" class="hidden" title="Toggle showing alert notifications">
+        <a href="#top" id="notification-button" class="hidden" title="{{ _('Toggle showing alert notifications') }}">
           <i class="fa fa-bell" aria-hidden="true"></i>
-          Alerts
+          {{ _('Alerts') }}
         </a>
       </li>
       <li>
-        <a href="{{ url_for('public.user_current') }}" title="Go to my user profile">
+        <a href="{{ url_for('public.user_current') }}" title="{{ _('Go to my user profile') }}">
           <i class="fa fa-user" aria-hidden="true"></i>
-          Profile
+          {{ _('Profile') }}
         </a>
       </li>
       <li>
-        <a href="{{ url_for('auth.logout') }}" title="Log out">
+        <a href="{{ url_for('auth.logout') }}" title="{{ _('Log out') }}">
           <i class="fa fa-sign-out" aria-hidden="true"></i>
         </a>
       </li>
     {% else %}
       <li>
-        <a href="{{ url_for('auth.enter') }}" title="Log in">
+        <a href="{{ url_for('auth.enter') }}" title="{{ _('Log in') }}">
           <i class="fa fa-sign-in" aria-hidden="true"></i>
-          Log&nbsp;in
+          {{ _('Log&nbsp;in') }}
         </a>
       </li>
     {% endif %}

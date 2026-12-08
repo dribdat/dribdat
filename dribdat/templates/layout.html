@@ -20,10 +20,10 @@
         &@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@,
           THIS EVENT WAS PRODUCED USING DRIBDAT.CC
  -->
-<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
-<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
-<!--[if IE 8]>    <html class="no-js lt-ie9" lang="en"> <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="{{ get_locale() }}"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="{{ get_locale() }}"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js lt-ie9" lang="{{ get_locale() }}"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="{{ get_locale() }}"> <!--<![endif]-->
 <head>
 
   <meta charset="utf-8"/>
@@ -54,7 +54,7 @@
   {% endif %}
   <link rel="shortcut icon" href="{{ url_for('static', filename='img/branding/favicon.png')}}" media="(prefers-color-scheme: light)"/>
   <link rel="shortcut icon" href="{{ url_for('static', filename='img/branding/favicon_inverted.png')}}" media="(prefers-color-scheme: dark)"/>
-  <link rel="alternate" type="application/rss+xml" title="RSS: Latest dribs" href="/feeds/dribs.xml">
+  <link rel="alternate" type="application/rss+xml" title="{{ _('RSS: Latest dribs') }}" href="/feeds/dribs.xml">
 
 </head>
 <body class="{% block body_class %}{% endblock %}" data-barba="wrapper">
@@ -81,7 +81,7 @@
       <div class="container container-messages">
         {% for category, message in messages %}
           <div class="alert alert-{{ category }} no-print alert-dismissible">
-           <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+           <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="{{ _('Close') }}"></button>
            {{message}}
           </div><!-- end .alert -->
         {% endfor %}

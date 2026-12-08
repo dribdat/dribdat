@@ -56,6 +56,7 @@ markdown-it-py = "^3"
 linkify-it-py = "^2"
 huggingface-hub = "^0"
 pyomo = "^6"
+flask-babel = "^4"
 
 [tool.poetry.group.dev.dependencies]
 factory-boy = "*"

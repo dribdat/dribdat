@@ -43,6 +43,7 @@ tests/.cache
 
 # Translations
 *.mo
+!dribdat/translations/*/LC_MESSAGES/messages.mo
 
 # Mr Developer
 .mr.developer.cfg
